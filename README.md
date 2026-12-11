@@ -143,6 +143,7 @@ After having completed this last step, the model is ready to be run with the spe
 
 ## Outputs
 Output files are written in the "outputs" folder next to the executable (src/bin/Debug/net8.0/outputs). The folders are created automatically at the first run. One file is written for each site, with the same name as the weather file.
+Output files are comma-separated, with the dot as decimal separator, whatever the language settings of the computer. To open them in Excel with a non-English language setting (e.g. Italian) use *Data → From Text/CSV*, choose "Comma" as delimiter and, if needed, set the decimal separator to "." in the import options.
 
 ### Infection models output
 Folder: "outputs/diseaseModels". One row per day, with the following columns:
