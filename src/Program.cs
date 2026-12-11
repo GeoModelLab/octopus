@@ -1,4 +1,6 @@
 ﻿using System.Collections.Generic;
+using System.Globalization;
+using System.Runtime.Intrinsics.X86;
 using System.Text.Json;
 using LLama.Native;
 using Models.Datatype;
@@ -6,6 +8,10 @@ using octoPusAI.ModelCallers;
 using octoPusAI.Readers;
 using Utils;
 
+
+// always use dot as decimal separator, whatever the system language 
+CultureInfo.DefaultThreadCurrentCulture = CultureInfo.InvariantCulture;
+CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;
 
 //config Llama
 NativeLibraryConfig.Instance.WithLogCallback(delegate (LLamaLogLevel level, string message) { Console.Write($"{level}: {message}"); });
